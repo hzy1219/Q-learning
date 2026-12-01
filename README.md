@@ -17,10 +17,10 @@
 
 三个构建目标：
 
-| 目标 | 用途 |
-| :--- | :--- |
-| `robot` | 主程序，菜单与训练/评估/存档 |
-| `mapgen` | 受控随机地图生成器，只产出地图文件 |
+| 目标        | 用途                               |
+| :---------- | :--------------------------------- |
+| `robot`     | 主程序，菜单与训练/评估/存档       |
+| `mapgen`    | 受控随机地图生成器，只产出地图文件 |
 | `robot_ext` | 扩展实验入口，与主程序共用核心实现 |
 
 ## 关键数据结构：Q 表是二维表
@@ -62,17 +62,17 @@ cmake --build build
 
 双击工程根目录的 `run.bat` 打开演示菜单，带参数时则直接转发给 `robot.exe`（例如 `run.bat --bfs`）。菜单项：
 
-| 选项 | 内容 |
-| :--- | :--- |
-| 1 | 启动 `robot.exe` |
-| 2 | 生成 5 张演示地图 |
-| 3 | 在 baseline 图上训练一次并保存 Q 表 |
-| 4 | 用该 Q 表评估同一张图 |
-| 5 | 生成 3 张变体图，跨布局评估 |
-| 6 | 扩展实验巡览：G1 换起点 / G2 改墙 / 传送门 / 塑形 / SARSA |
-| 7 | 打开演示数据文件夹 |
-| 8 | 用记事本打开 `results\README.md` |
-| 0 | 退出 |
+| 选项 | 内容                                                      |
+| :--- | :-------------------------------------------------------- |
+| 1    | 启动 `robot.exe`                                          |
+| 2    | 生成 5 张演示地图                                         |
+| 3    | 在 baseline 图上训练一次并保存 Q 表                       |
+| 4    | 用该 Q 表评估同一张图                                     |
+| 5    | 生成 3 张变体图，跨布局评估                               |
+| 6    | 扩展实验巡览：G1 换起点 / G2 改墙 / 传送门 / 塑形 / SARSA |
+| 7    | 打开演示数据文件夹                                        |
+| 8    | 用记事本打开 `results\README.md`                          |
+| 0    | 退出                                                      |
 
 菜单 2–6 的产物写在 `demo_data\`（已加入 `.gitignore`）。若该目录不可写，会改用 `%TEMP%\qlearning-demo\` 并打印提示。
 
@@ -100,20 +100,20 @@ build\robot.exe --map=data\maps\baseline.txt --demo --load-q=q_table.txt
 
 命令行选项：
 
-| 选项 | 作用 |
-| :--- | :--- |
-| `--config=<路径>` | 指定配置文件，默认 `config.txt` |
-| `--map=<路径>` | 覆盖地图，路径中不能含 `#` |
-| `--set <键>=<值>` | 覆盖单个参数，可重复 |
-| `--seed=<非负整数>` | 覆盖随机种子，最后生效 |
-| `--out=<路径>` | 写出本次生效的完整参数快照，可被 `--config` 原样读回 |
-| `--print-config` | 打印生效参数后退出 |
-| `--bfs` | 打印地图与 BFS 最短路后退出 |
-| `--episode=<N>` | 跑 N 个随机回合（ε=1、不学习），逐步打印 |
-| `--train` / `--demo` | 训练 / 用 Q 表贪心走一回合 |
-| `--csv` / `--save-q` / `--load-q` | 评估结果 CSV / 保存 / 加载 Q 表 |
-| `--batch` | 训练 + 评估 + 写 CSV 后退出，供批量脚本调用 |
-| `-h`, `--help` | 帮助 |
+| 选项                              | 作用                                                 |
+| :-------------------------------- | :--------------------------------------------------- |
+| `--config=<路径>`                 | 指定配置文件，默认 `config.txt`                      |
+| `--map=<路径>`                    | 覆盖地图，路径中不能含 `#`                           |
+| `--set <键>=<值>`                 | 覆盖单个参数，可重复                                 |
+| `--seed=<非负整数>`               | 覆盖随机种子，最后生效                               |
+| `--out=<路径>`                    | 写出本次生效的完整参数快照，可被 `--config` 原样读回 |
+| `--print-config`                  | 打印生效参数后退出                                   |
+| `--bfs`                           | 打印地图与 BFS 最短路后退出                          |
+| `--episode=<N>`                   | 跑 N 个随机回合（ε=1、不学习），逐步打印             |
+| `--train` / `--demo`              | 训练 / 用 Q 表贪心走一回合                           |
+| `--csv` / `--save-q` / `--load-q` | 评估结果 CSV / 保存 / 加载 Q 表                      |
+| `--batch`                         | 训练 + 评估 + 写 CSV 后退出，供批量脚本调用          |
+| `-h`, `--help`                    | 帮助                                                 |
 
 退出码：`0` 成功，`1` 运行期失败，`2` 参数错误。批量脚本据此区分，单个错例不会中断整批。
 
@@ -158,28 +158,28 @@ wall_reward = -1
 
 每个 seed 一份，由 `--batch` / `--csv` 写出。下面逐列释义：
 
-| 列 | 类型 | 含义 | 取值域 |
-| :--- | :--- | :--- | :--- |
-| `seed` | 整数 | 本次训练的随机种子（命令行 `--seed` 最后生效） | ≥ 0 |
-| `map_id` | 字符串 | 地图标识，取地图文件名去掉 `.txt`（`mapIdFromPath`） | 如 `baseline` |
-| `episodes` | 整数 | 训练回合数 = `train_episodes`；`train_success_rate` 的分母就是它 | > 0 |
-| `alpha` | 实数 | 学习率 | (0, 1] |
-| `gamma` | 实数 | 折扣因子 | [0, 1] |
-| `epsilon` | 实数 | 初始探索率 | [0, 1] |
-| `epsilon_min` | 实数 | 探索率下限 | [0, 1] 且 ≤ `epsilon` |
-| `epsilon_decay` | 实数 | 每回合衰减乘数 | (0, 1] |
-| `max_steps` | 整数 | 单回合步数硬上限 | > 0 |
-| `max_steps_multiplier` | 整数 | 步数上限 = `min(max_steps, multiplier × BFS)` | ≥ 1 |
-| `step_reward` | 实数 | 普通移动的即时奖励 | 任意实数 |
-| `goal_reward` | 实数 | 到达终点的即时奖励 | 任意实数 |
-| `wall_reward` | 实数 | 撞墙的即时奖励 | 任意实数 |
-| `train_success_rate` | 实数 | 训练阶段成功回合数 ÷ `episodes` | [0, 1] |
-| `eval_success_rate` | 实数 | 评估阶段（ε=0、100 回合、Q 冻结）成功回合数 ÷ 100 | [0, 1] |
-| `avg_steps_on_success` | 实数 | 评估阶段只对成功回合取平均步数；无成功回合时为 0 | ≥ 0 |
-| `avg_steps_all` | 实数 | 评估阶段含截断回合的平均步数（截断回合按上限计入） | ≥ 0 |
-| `truncated_count` | 整数 | 评估阶段（100 回合）中步数耗尽仍未到达终点的回合数，不是训练阶段的截断数 | 0–100 |
-| `bfs_steps` | 整数 | 该地图的 BFS 最短路步数，作为步数标尺 | ≥ 0；不可达为 −1 |
-| `path` | 字符串 | 评估中第一个成功回合的动作序列，`;` 分隔，字母为 `U/D/L/R` | 空或动作串 |
+| 列                     | 类型   | 含义                                                                     | 取值域                |
+| :--------------------- | :----- | :----------------------------------------------------------------------- | :-------------------- |
+| `seed`                 | 整数   | 本次训练的随机种子（命令行 `--seed` 最后生效）                           | ≥ 0                   |
+| `map_id`               | 字符串 | 地图标识，取地图文件名去掉 `.txt`（`mapIdFromPath`）                     | 如 `baseline`         |
+| `episodes`             | 整数   | 训练回合数 = `train_episodes`；`train_success_rate` 的分母就是它         | > 0                   |
+| `alpha`                | 实数   | 学习率                                                                   | (0, 1]                |
+| `gamma`                | 实数   | 折扣因子                                                                 | [0, 1]                |
+| `epsilon`              | 实数   | 初始探索率                                                               | [0, 1]                |
+| `epsilon_min`          | 实数   | 探索率下限                                                               | [0, 1] 且 ≤ `epsilon` |
+| `epsilon_decay`        | 实数   | 每回合衰减乘数                                                           | (0, 1]                |
+| `max_steps`            | 整数   | 单回合步数硬上限                                                         | > 0                   |
+| `max_steps_multiplier` | 整数   | 步数上限 = `min(max_steps, multiplier × BFS)`                            | ≥ 1                   |
+| `step_reward`          | 实数   | 普通移动的即时奖励                                                       | 任意实数              |
+| `goal_reward`          | 实数   | 到达终点的即时奖励                                                       | 任意实数              |
+| `wall_reward`          | 实数   | 撞墙的即时奖励                                                           | 任意实数              |
+| `train_success_rate`   | 实数   | 训练阶段成功回合数 ÷ `episodes`                                          | [0, 1]                |
+| `eval_success_rate`    | 实数   | 评估阶段（ε=0、100 回合、Q 冻结）成功回合数 ÷ 100                        | [0, 1]                |
+| `avg_steps_on_success` | 实数   | 评估阶段只对成功回合取平均步数；无成功回合时为 0                         | ≥ 0                   |
+| `avg_steps_all`        | 实数   | 评估阶段含截断回合的平均步数（截断回合按上限计入）                       | ≥ 0                   |
+| `truncated_count`      | 整数   | 评估阶段（100 回合）中步数耗尽仍未到达终点的回合数，不是训练阶段的截断数 | 0–100                 |
+| `bfs_steps`            | 整数   | 该地图的 BFS 最短路步数，作为步数标尺                                    | ≥ 0；不可达为 −1      |
+| `path`                 | 字符串 | 评估中第一个成功回合的动作序列，`;` 分隔，字母为 `U/D/L/R`               | 空或动作串            |
 
 `avg_steps_on_success` 与 `avg_steps_all` 的差别只在有截断回合时显现：全成功时两列相等（`baseline` 都是 7）。`bfs_steps` 为 −1（不可达）或 0（起终点同格）的边界图不进主表均值——前者没有标尺可比，后者 `step_ratio` 会除零。
 
@@ -187,15 +187,15 @@ wall_reward = -1
 
 由主程序菜单 9「保存训练记录」或 `robot_ext.exe --episodes=<路径>` 写出，两边格式完全相同、可以互相读取（`storage.cpp` 的 `saveEpisodesCsv` 与 `ext_main.cpp` 的 `writeExtEpisodesCsv` 共用同一份定义）。加载时校验表头逐字匹配、7 列、回合号从 1 连续、`success`/`truncated` 只能是 0/1。
 
-| 列 | 类型 | 含义 | 取值域 |
-| :--- | :--- | :--- | :--- |
-| `episode` | 整数 | 回合号，从 1 连续递增 | ≥ 1 |
-| `steps` | 整数 | 该回合实际走了多少步（撞墙也算一步） | ≥ 0 |
-| `success` | 0/1 | 该回合是否到达终点 | 0 或 1 |
-| `truncated` | 0/1 | 该回合是否因步数耗尽被截断（与 `success` 互斥） | 0 或 1 |
-| `ep_return` | 实数 | 该回合累计回报（6 位小数） | 任意实数 |
-| `epsilon` | 实数 | 该回合实际使用的探索率（衰减前） | [0, 1] |
-| `td_mean` | 实数 | 该回合所有 Q 更新项的 \|TD 误差\| 均值；撞墙且状态未变的步不计入 | ≥ 0 |
+| 列          | 类型 | 含义                                                             | 取值域   |
+| :---------- | :--- | :--------------------------------------------------------------- | :------- |
+| `episode`   | 整数 | 回合号，从 1 连续递增                                            | ≥ 1      |
+| `steps`     | 整数 | 该回合实际走了多少步（撞墙也算一步）                             | ≥ 0      |
+| `success`   | 0/1  | 该回合是否到达终点                                               | 0 或 1   |
+| `truncated` | 0/1  | 该回合是否因步数耗尽被截断（与 `success` 互斥）                  | 0 或 1   |
+| `ep_return` | 实数 | 该回合累计回报（6 位小数）                                       | 任意实数 |
+| `epsilon`   | 实数 | 该回合实际使用的探索率（衰减前）                                 | [0, 1]   |
+| `td_mean`   | 实数 | 该回合所有 Q 更新项的 \|TD 误差\| 均值；撞墙且状态未变的步不计入 | ≥ 0      |
 
 末行的 `epsilon` 与训练汇总里的「末 eps」是同一个数（`TrainStats::finalEpsilon` 取自最后一回合实际用的 ε，不是衰减后的下一个值）。
 
@@ -215,13 +215,13 @@ Q 表的来源写在存档首部的 `# meta` 行里，格式为 `source=known|un
 
 `robot_ext.exe --qmap=<路径>` 写出，每格一行，用于画 Q 值热力图与 argmax 箭头图：
 
-| 列 | 类型 | 含义 |
-| :--- | :--- | :--- |
-| `r`, `c` | 整数 | 行、列坐标（0 起） |
-| `wall` | 0/1 | 该格是否为墙 |
-| `qU`, `qD`, `qL`, `qR` | 实数 | 上/下/左/右四个动作的 Q 值（17 位精度，墙格为占位的 0） |
-| `maxQ` | 实数 | 四个合法动作中的最大 Q 值（墙格或四邻全越界时为 0） |
-| `argmax` | 整数 | 取到 `maxQ` 的动作编号（0=上 1=下 2=左 3=右）；无合法动作时为 −1 |
+| 列                     | 类型 | 含义                                                             |
+| :--------------------- | :--- | :--------------------------------------------------------------- |
+| `r`, `c`               | 整数 | 行、列坐标（0 起）                                               |
+| `wall`                 | 0/1  | 该格是否为墙                                                     |
+| `qU`, `qD`, `qL`, `qR` | 实数 | 上/下/左/右四个动作的 Q 值（17 位精度，墙格为占位的 0）          |
+| `maxQ`                 | 实数 | 四个合法动作中的最大 Q 值（墙格或四邻全越界时为 0）              |
+| `argmax`               | 整数 | 取到 `maxQ` 的动作编号（0=上 1=下 2=左 3=右）；无合法动作时为 −1 |
 
 ### 地图清单 manifest（两套 8 列）
 
@@ -292,24 +292,23 @@ python -X utf8 scripts\ext_plots_optional.py --dir <批次目录>
 
 本项目的算法均为自行实现（未使用任何强化学习库），思路来自以下公开资料：
 
-1. Sutton, R. S., & Barto, A. G. (2018). *Reinforcement Learning: An Introduction* (2nd ed.). MIT Press. — 第 6 章 "Temporal-Difference Learning" 给出 TD(0) 与 Q-learning 的标准更新式 `Q(s,a) ← Q(s,a) + α[r + γ·max Q(s',·) − Q(s,a)]`，本项目的 `runEpisodeCore`（`src/trainer.cpp`）逐项对应该式；同章 SARSA 的 on-policy 更新用于扩展实验的对照。
-2. Watkins, C. J. C. H., & Dayan, P. (1992). Q-learning. *Machine Learning*, 8(3–4), 279–292. — Q-learning 在有限 MDP 上以概率 1 收敛的条件（每个状态-动作对被无限次访问、学习率满足 Robbins-Monro 条件）；本项目用「ε 衰减到下限 + 2000 回合」近似这一条件，并在 `docs/extension.md` §10.5 说明未完全收敛的边界。
-3. Sutton, R. S. (1988). Learning to predict by the methods of temporal differences. *Machine Learning*, 3(1), 9–44. — TD 误差的定义，对应逐回合 CSV 的 `td_mean` 列。
-4. Ng, A. Y., Harada, D., & Russell, S. (1999). Policy invariance under reward transformations: Theory and application to reward shaping. *ICML 1999*, 278–287. — 势函数塑形（potential-based shaping）不改变最优策略的证明；扩展实验的塑形组据此选用「负曼哈顿距离势」，并验证塑形项在回合结束时归零。
-5. Russell, S., & Norvig, P. (2021). *Artificial Intelligence: A Modern Approach* (4th ed.). Pearson. — 第 3 章广度优先搜索，对应 `bfsShortestPath` 与「最短路标尺」的用法。
+1. Sutton, R. S., & Barto, A. G. (2018). _Reinforcement Learning: An Introduction_ (2nd ed.). MIT Press. — 第 6 章 "Temporal-Difference Learning" 给出 TD(0) 与 Q-learning 的标准更新式 `Q(s,a) ← Q(s,a) + α[r + γ·max Q(s',·) − Q(s,a)]`，本项目的 `runEpisodeCore`（`src/trainer.cpp`）逐项对应该式；同章 SARSA 的 on-policy 更新用于扩展实验的对照。
+2. Watkins, C. J. C. H., & Dayan, P. (1992). Q-learning. _Machine Learning_, 8(3–4), 279–292. — Q-learning 在有限 MDP 上以概率 1 收敛的条件（每个状态-动作对被无限次访问、学习率满足 Robbins-Monro 条件）；本项目用「ε 衰减到下限 + 2000 回合」近似这一条件，并在 `docs/extension.md` §10.5 说明未完全收敛的边界。
+3. Sutton, R. S. (1988). Learning to predict by the methods of temporal differences. _Machine Learning_, 3(1), 9–44. — TD 误差的定义，对应逐回合 CSV 的 `td_mean` 列。
+4. Ng, A. Y., Harada, D., & Russell, S. (1999). Policy invariance under reward transformations: Theory and application to reward shaping. _ICML 1999_, 278–287. — 势函数塑形（potential-based shaping）不改变最优策略的证明；扩展实验的塑形组据此选用「负曼哈顿距离势」，并验证塑形项在回合结束时归零。
+5. Russell, S., & Norvig, P. (2021). _Artificial Intelligence: A Modern Approach_ (4th ed.). Pearson. — 第 3 章广度优先搜索，对应 `bfsShortestPath` 与「最短路标尺」的用法。
 
 ### 工具
 
-| 工具 | 版本 | 用途 |
-| :--- | :--- | :--- |
-| MinGW-W64 g++ | 8.1.0 | 主编译器，`-std=c++11 -Wall -Wextra -Wpedantic` |
-| CMake | 4.4.4 | 构建定义（`CMakeLists.txt`，三个目标） |
-| Ninja | 1.13.2 | CMake 的生成器 |
-| PowerShell | 5.1（Windows 自带） | `scripts/*.ps1`：批量实验、自测、汇总 |
-| Python + matplotlib | 3.11 / 3.x | `scripts/*.py`：出图（Q 值热力图、成功率曲线、路径叠加图） |
-| Git | — | 版本管理 |
+| 工具                | 版本                | 用途                                                       |
+| :------------------ | :------------------ | :--------------------------------------------------------- |
+| MinGW-W64 g++       | 8.1.0               | 主编译器，`-std=c++11 -Wall -Wextra -Wpedantic`            |
+| CMake               | 4.4.4               | 构建定义（`CMakeLists.txt`，三个目标）                     |
+| Ninja               | 1.13.2              | CMake 的生成器                                             |
+| PowerShell          | 5.1（Windows 自带） | `scripts/*.ps1`：批量实验、自测、汇总                      |
+| Python + matplotlib | 3.11 / 3.x          | `scripts/*.py`：出图（Q 值热力图、成功率曲线、路径叠加图） |
+| Git                 | —                   | 版本管理                                                   |
 
-FNV-1a 哈希：Q 表存档与地图清单里的 `layout_hash` 用 Fowler–Noll–Vo 1a（64 位）对地图的字符布局做哈希，实现见 `src/grid.cpp` 的 `fnv1a64`。算法规范见 Noll, L. C. (2012). *FNV Hash*（http://www.isthe.com/chongo/tech/comp/fnv/ ），本项目用 offset basis `14695981039346656037`、prime `1099511628211`、按字节异或后相乘。
+FNV-1a 哈希：Q 表存档与地图清单里的 `layout_hash` 用 Fowler–Noll–Vo 1a（64 位）对地图的字符布局做哈希，实现见 `src/grid.cpp` 的 `fnv1a64`。算法规范见 Noll, L. C. (2012). _FNV Hash_（http://www.isthe.com/chongo/tech/comp/fnv/ ），本项目用 offset basis `14695981039346656037`、prime `1099511628211`、按字节异或后相乘。
 
 AI 辅助说明：代码、文档与实验脚本在编写过程中使用了 AI 编程助手（DeepSeek）做代码审查、文档校对与自测脚本补全；所有算法实现、实验数据与结论均由本人在本机运行验证，`docs/reproduce.md` 记录了完整复现步骤，`scripts/selftest_p1..p6.ps1` 可独立复跑全部 142 条断言。
->>>>>>> master
