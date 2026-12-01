@@ -1,0 +1,4 @@
+baseline	.\data\maps\baseline.txt
+corridor	.\data\maps\corridor.txt
+dead_ends	.\data\maps\dead_ends.txt
+open_field	.\data\maps\open_field.txt

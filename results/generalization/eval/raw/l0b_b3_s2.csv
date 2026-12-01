@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+g0b,l0b,2,g10_rho0.20,15,15,24,ea8fbf7c9bb6c685,results/generalization/train15c/seed2/q_table.txt,1,100,100,1.000000,24.000000,24.000000,0,1.000000,128,127,0.992188,0

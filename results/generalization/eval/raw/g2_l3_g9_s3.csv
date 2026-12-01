@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+g2,l3,3,g9,7,7,7,a3d196db2584b79b,results/generalization/train/seed3/q_table.txt,0,100,59,0.590000,19.101695,25.620000,41,2.728814,16,11,0.687500,0

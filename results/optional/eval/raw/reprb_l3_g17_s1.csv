@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps,env,repr,table_states,alias_rate
+reprb,reprb_l3,1,g17,7,7,7,f866cc6d86bb6ad7,results/ext-opt-20261115-185333/train/reprb/seed1/q_table.txt,0,100,38,0.380000,23.473684,30.620000,62,3.353383,19,0,0.000000,-1,grid,relpat,86528,0.000000

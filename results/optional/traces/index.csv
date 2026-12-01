@@ -1,0 +1,4 @@
+﻿"level","map_id","map_path","success_rate","trace"
+"base_l3","g12","data/maps/ext/g2/L3/g12.txt","0.000000","results/optional/traces/base_l3_g12.csv"
+"reprb_l3","g14","data/maps/ext/g2/L3/g14.txt","0.130000","results/optional/traces/reprb_l3_g14.csv"
+"portal","portal","data/maps/ext/portal/portal.txt","1.000000","results/optional/traces/portal_trace.csv"

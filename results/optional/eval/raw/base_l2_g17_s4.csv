@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+base,base_l2,4,g17,7,7,9,da7abf701abe3992,results/ext-opt-20261115-185333/train/base/seed4/q_table.txt,0,100,0,0.000000,0.000000,45.000000,100,-1.000000,11,10,0.909091,0

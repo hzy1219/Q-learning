@@ -1,0 +1,73 @@
+# 构建产物
+build/
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.ninja
+compile_commands.json
+
+# 可执行文件与中间产物
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+*.ilk
+*.map
+
+# IDE / 编辑器
+.vscode/
+.vs/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.swp
+*~
+
+# 笔记工具
+.obsidian/
+.workbuddy/
+.canvas
+
+# 临时与备份文件
+*.bak
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 演示数据
+demo_data/
+
+# 运行时临时输出
+results/*.tmp
+results/**/*.tmp
+# Python 脚本导入模块时生成的字节码缓存
+__pycache__/
+*.pyc
+# 自测脚本的临时目录（每次跑 selftest_p*.ps1 都会重建，不进仓库）
+results/_selftest_*/
+# 主程序菜单 4/9 的默认存档位置（在工程根目录）
+/q_table.txt
+/episodes.csv
+
+# 报告生成过程的中间产物（成品 docx/pdf 与源码脚本入库）
+report/lo_profile/
+report/pdfpng/
+report/slides/png/
+report/_toc_entries.json
+report/_toc_pages.json
+report/.~lock*
+report/slides/*.aux
+report/slides/*.nav
+report/slides/*.out
+report/slides/*.snm
+report/slides/*.toc
+report/slides/*.vrb
+report/slides/*.log

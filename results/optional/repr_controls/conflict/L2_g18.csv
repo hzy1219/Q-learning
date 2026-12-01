@@ -1,0 +1,2 @@
+base,other,base_rows,base_cols,other_rows,other_cols,base_hash,other_hash,shared_keys,legal_conflicts,successor_conflicts,best_action_conflicts,any_conflict,has_shared_key,conditional_conflict_rate
+data/maps/baseline.txt,data/maps/ext/g2/L2/g18.txt,7,7,7,7,b9766efac14f9587,976df7c9c69feb01,9,0,3,2,4,1,0.444444

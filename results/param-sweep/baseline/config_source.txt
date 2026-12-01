@@ -1,0 +1,22 @@
+# baseline —— 主实验参数（与工程根目录的 config.txt 逐字一致）
+# 扫描实验的对照组：其他配置文件只允许改动一个键，其余必须与本文件相同。
+# 用 --print-config 对比两份快照即可确认「只改了一个变量」（notes/04 §5）。
+
+# ---- 环境输入（不是扫描变量：主实验按地图循环时由 --map 覆盖）----
+map = data/maps/baseline.txt
+
+# ---- 学习参数 ----
+alpha = 0.1              # 学习率，范围 (0, 1]，不得为 0
+gamma = 0.9              # 折扣因子，范围 [0, 1]
+epsilon = 1.0            # 训练 eps 初值
+epsilon_min = 0.05       # eps 下限
+epsilon_decay = 0.995    # 每回合乘数
+train_episodes = 2000    # 训练回合数
+max_steps = 200          # 每回合步数绝对上限
+max_steps_multiplier = 5 # 实际上限 = min(max_steps, k * BFS)
+seed = 1                 # 会被 --seed 覆盖
+
+# ---- 奖励设置 ----
+step_reward = -1
+goal_reward = 0
+wall_reward = -1

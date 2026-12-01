@@ -1,0 +1,2 @@
+map_id,level,rows,cols,changed_cells,changed_on_path,bfs_steps,layout_hash
+g1c_dead_ends,g1c,7,7,2,0,5,e367c2b688465164

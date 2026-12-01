@@ -1,0 +1,16 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+g1,g1a,1,g1a,7,7,3,28d812e8105073b3,results/generalization/train/seed1/q_table.txt,0,100,100,1.000000,3.000000,3.000000,0,1.000000,19,18,0.947368,0
+g1,g1a,2,g1a,7,7,3,28d812e8105073b3,results/generalization/train/seed2/q_table.txt,0,100,100,1.000000,3.000000,3.000000,0,1.000000,19,18,0.947368,0
+g1,g1a,3,g1a,7,7,3,28d812e8105073b3,results/generalization/train/seed3/q_table.txt,0,100,100,1.000000,3.000000,3.000000,0,1.000000,19,18,0.947368,0
+g1,g1a,4,g1a,7,7,3,28d812e8105073b3,results/generalization/train/seed4/q_table.txt,0,100,100,1.000000,3.000000,3.000000,0,1.000000,19,18,0.947368,0
+g1,g1a,5,g1a,7,7,3,28d812e8105073b3,results/generalization/train/seed5/q_table.txt,0,100,100,1.000000,3.000000,3.000000,0,1.000000,19,18,0.947368,0
+g1,g1a,1,g1a_dead_ends,7,7,6,8bdf0fcd0beff360,results/generalization/train-dead/seed1/q_table.txt,0,100,100,1.000000,6.000000,6.000000,0,1.000000,18,17,0.944444,0
+g1,g1a,2,g1a_dead_ends,7,7,6,8bdf0fcd0beff360,results/generalization/train-dead/seed2/q_table.txt,0,100,100,1.000000,6.000000,6.000000,0,1.000000,18,17,0.944444,0
+g1,g1a,3,g1a_dead_ends,7,7,6,8bdf0fcd0beff360,results/generalization/train-dead/seed3/q_table.txt,0,100,100,1.000000,6.000000,6.000000,0,1.000000,18,17,0.944444,0
+g1,g1a,4,g1a_dead_ends,7,7,6,8bdf0fcd0beff360,results/generalization/train-dead/seed4/q_table.txt,0,100,100,1.000000,6.000000,6.000000,0,1.000000,18,17,0.944444,0
+g1,g1a,5,g1a_dead_ends,7,7,6,8bdf0fcd0beff360,results/generalization/train-dead/seed5/q_table.txt,0,100,100,1.000000,6.000000,6.000000,0,1.000000,18,17,0.944444,0
+g1,g1a,1,g1a_open_field,5,5,2,32d9787a76140ea3,results/generalization/train-open/seed1/q_table.txt,0,100,100,1.000000,2.000000,2.000000,0,1.000000,9,8,0.888889,0
+g1,g1a,2,g1a_open_field,5,5,2,32d9787a76140ea3,results/generalization/train-open/seed2/q_table.txt,0,100,100,1.000000,2.000000,2.000000,0,1.000000,9,8,0.888889,0
+g1,g1a,3,g1a_open_field,5,5,2,32d9787a76140ea3,results/generalization/train-open/seed3/q_table.txt,0,100,100,1.000000,2.000000,2.000000,0,1.000000,9,8,0.888889,0
+g1,g1a,4,g1a_open_field,5,5,2,32d9787a76140ea3,results/generalization/train-open/seed4/q_table.txt,0,100,100,1.000000,2.000000,2.000000,0,1.000000,9,8,0.888889,0
+g1,g1a,5,g1a_open_field,5,5,2,32d9787a76140ea3,results/generalization/train-open/seed5/q_table.txt,0,100,100,1.000000,2.000000,2.000000,0,1.000000,9,8,0.888889,0

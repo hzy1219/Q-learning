@@ -1,0 +1,2 @@
+map_id,level,rows,cols,changed_cells,changed_on_path,bfs_steps,layout_hash
+g1c15c,g1c,15,15,2,0,15,2d97e9c640b7451b

@@ -1,0 +1,14 @@
+# 本次实验生效的完整参数（--out 快照，可被 --config 原样读回）
+map = .\data\maps\open_field.txt
+alpha = 0.1
+gamma = 0.9
+epsilon = 0.05
+epsilon_min = 0.05
+epsilon_decay = 0.995
+train_episodes = 2000
+max_steps = 200
+max_steps_multiplier = 5
+seed = 1
+step_reward = -1
+goal_reward = 0
+wall_reward = -1

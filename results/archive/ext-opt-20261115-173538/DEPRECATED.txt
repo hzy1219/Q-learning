@@ -1,0 +1,4 @@
+[已作废] 本批次不要引用。
+原因：没有选做诊断轨迹（portal / 表示 A vs B），且被带 traces 的新批次取代。
+替代：results/ext-opt-20261115-185333/
+说明：results/README.md。

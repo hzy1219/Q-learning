@@ -1,0 +1,18 @@
+# 网格机器人 Q-learning 参数（主实验使用这一套）
+# 格式 key = value，允许 # 开头的整行注释与行尾注释；路径中不能含 #。
+
+map = data/maps/baseline.txt   # 地图文件
+
+alpha = 0.1              # 学习率，(0, 1]
+gamma = 0.9              # 折扣因子，[0, 1]
+epsilon = 1.0            # 训练 eps 初值，[0, 1]
+epsilon_min = 0.05       # eps 下限，[0, 1]，且 <= epsilon
+epsilon_decay = 0.995    # 每回合乘数，(0, 1]
+train_episodes = 2000    # 训练回合数
+max_steps = 200          # 每回合步数绝对上限
+max_steps_multiplier = 5 # 实际上限 = min(max_steps, k * BFS)
+seed = 1                 # 随机种子，可被 --seed 覆盖
+
+step_reward = -1         # 每走一步的奖励
+goal_reward = 0          # 到达终点的奖励
+wall_reward = -1         # 撞墙奖励；撞墙时位置不变，仍消耗一步

@@ -1,0 +1,2 @@
+map_id,level,rows,cols,changed_cells,changed_on_path,bfs_steps,layout_hash
+g1a_open_field,g1a,5,5,2,1,2,32d9787a76140ea3

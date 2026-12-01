@@ -1,0 +1,16 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+g1-15,g1c15,1,g1c,15,15,16,4b8e39f4cccee681,results/generalization/train15/seed1/q_table.txt,0,100,0,0.000000,0.000000,80.000000,100,-1.000000,143,142,0.993007,0
+g1-15,g1c15,2,g1c,15,15,16,4b8e39f4cccee681,results/generalization/train15/seed2/q_table.txt,0,100,0,0.000000,0.000000,80.000000,100,-1.000000,143,142,0.993007,0
+g1-15,g1c15,3,g1c,15,15,16,4b8e39f4cccee681,results/generalization/train15/seed3/q_table.txt,0,100,0,0.000000,0.000000,80.000000,100,-1.000000,143,142,0.993007,0
+g1-15,g1c15,4,g1c,15,15,16,4b8e39f4cccee681,results/generalization/train15/seed4/q_table.txt,0,100,0,0.000000,0.000000,80.000000,100,-1.000000,143,142,0.993007,0
+g1-15,g1c15,5,g1c,15,15,16,4b8e39f4cccee681,results/generalization/train15/seed5/q_table.txt,0,100,0,0.000000,0.000000,80.000000,100,-1.000000,143,142,0.993007,0
+g1-15,g1c15,1,g1c15b,15,15,14,ad142484ea9550fe,results/generalization/train15b/seed1/q_table.txt,0,100,0,0.000000,0.000000,70.000000,100,-1.000000,138,137,0.992754,0
+g1-15,g1c15,2,g1c15b,15,15,14,ad142484ea9550fe,results/generalization/train15b/seed2/q_table.txt,0,100,0,0.000000,0.000000,70.000000,100,-1.000000,138,137,0.992754,0
+g1-15,g1c15,3,g1c15b,15,15,14,ad142484ea9550fe,results/generalization/train15b/seed3/q_table.txt,0,100,0,0.000000,0.000000,70.000000,100,-1.000000,138,137,0.992754,0
+g1-15,g1c15,4,g1c15b,15,15,14,ad142484ea9550fe,results/generalization/train15b/seed4/q_table.txt,0,100,0,0.000000,0.000000,70.000000,100,-1.000000,138,137,0.992754,0
+g1-15,g1c15,5,g1c15b,15,15,14,ad142484ea9550fe,results/generalization/train15b/seed5/q_table.txt,0,100,0,0.000000,0.000000,70.000000,100,-1.000000,138,137,0.992754,0
+g1-15,g1c15,1,g1c15c,15,15,15,2d97e9c640b7451b,results/generalization/train15c/seed1/q_table.txt,0,100,0,0.000000,0.000000,75.000000,100,-1.000000,128,127,0.992188,0
+g1-15,g1c15,2,g1c15c,15,15,15,2d97e9c640b7451b,results/generalization/train15c/seed2/q_table.txt,0,100,0,0.000000,0.000000,75.000000,100,-1.000000,128,127,0.992188,0
+g1-15,g1c15,3,g1c15c,15,15,15,2d97e9c640b7451b,results/generalization/train15c/seed3/q_table.txt,0,100,0,0.000000,0.000000,75.000000,100,-1.000000,128,127,0.992188,0
+g1-15,g1c15,4,g1c15c,15,15,15,2d97e9c640b7451b,results/generalization/train15c/seed4/q_table.txt,0,100,0,0.000000,0.000000,75.000000,100,-1.000000,128,127,0.992188,0
+g1-15,g1c15,5,g1c15c,15,15,15,2d97e9c640b7451b,results/generalization/train15c/seed5/q_table.txt,0,100,0,0.000000,0.000000,75.000000,100,-1.000000,128,127,0.992188,0
