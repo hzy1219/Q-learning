@@ -1,0 +1,8 @@
+#robot-qtable v1
+map 7 7 b9766efac14f9587
+actions 4
+# meta alpha=0.1 gamma=0.9 seed=1 episodes=2000
+# state action q
+0 0 0
+0 1 0
+...

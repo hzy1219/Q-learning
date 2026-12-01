@@ -1,0 +1,15 @@
+﻿# P5 选做实验运行记录
+时间        = 2026-11-15 17:31:14
+exe         = D:\Desktop\cpp大作业\build\robot_ext.exe
+exe_sha256  = B91F6D245E74FD1FE7DE7749CDB1C11FE5D704E1AF6025321671C2CAA285557B
+seeds       = 1/2/3/4/5
+train_episodes = 2000
+eval_runs   = 100
+maps/level  = 20
+phi         = 1
+quick       = False
+ps_version  = 5.1.26100.9818
+
+变体：base / shaping / sarsa / portal / reprb（详见 docs/扩展实验.md §4、§7）
+命令：robot_ext.exe --task=train [--phi=<w>|--algo=sarsa|--env=portal|--repr=relpat] ...
+      robot_ext.exe --task=eval  --init-q=... [--env=portal|--repr=relpat] [--allow-layout-mismatch] ...

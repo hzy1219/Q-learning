@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+g1,g1c,2,g1c_dead_ends,7,7,5,e367c2b688465164,results/generalization/train-dead/seed2/q_table.txt,0,100,0,0.000000,0.000000,25.000000,100,-1.000000,18,17,0.944444,0

@@ -1,0 +1,15 @@
+# 批次运行记录
+时间        = 2026-12-01 11:09:11
+src_commit  = de52e3a10912ab38f577b9d9eff4e0bc7be00e10
+exe         = .\build\robot.exe
+exe_sha256  = 5958403E5D82CBE916FEC3D0C81D0400C356706E8FF74F2F97ADC69465FD3AD3
+config      = D:\Desktop\Q-learning\configs\baseline.txt
+seeds       = 1/2/3/4/5
+maps        = 4
+command     = powershell -ExecutionPolicy Bypass -File scripts\sweep.ps1 -Config .\configs\baseline.txt -MapDir .\data\maps -Seeds "1,2,3,4,5" -Tag main
+
+地图 SHA-256 前 16 位（换一张图结果就不可比，源图是输入的一部分）：
+  .\data\maps\baseline.txt  3845FE8A5A2E84D3
+  .\data\maps\corridor.txt  E32F16A59920479F
+  .\data\maps\dead_ends.txt  22CB6D4A10BAC057
+  .\data\maps\open_field.txt  37E2DE2C8DC4ED6A

@@ -1,0 +1,2 @@
+map_id,rows,cols,density,bfs_steps,detour_ratio,sg_manhattan,layout_hash
+g8_rho0.20,15,15,0.1834,24,1.000,24,e057fc26041bde4e

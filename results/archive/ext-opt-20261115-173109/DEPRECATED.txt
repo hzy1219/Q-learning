@@ -1,0 +1,4 @@
+[已作废] 本批次不要引用。
+原因：只有 5 个变体（base/shaping/sarsa/portal/reprb），缺 eps005 / eps05 / alpha03，参数敏感性不完整。
+替代：results/ext-opt-20261115-173538/
+说明：results/README.md。

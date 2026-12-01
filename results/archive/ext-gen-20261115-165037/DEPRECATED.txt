@@ -1,0 +1,4 @@
+[已作废] 本批次不要引用。
+原因：L1 只有 13 张不同地图（5 组重复）、L2 18 张；summary 的 step_ratio 把失败哨兵 -1 混进均值（L2 显示 -0.200）。
+替代：results/ext-gen-20261115-173401/
+说明：docs/扩展实验.md §10.4、results/README.md。

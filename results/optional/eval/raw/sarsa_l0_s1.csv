@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+sarsa,sarsa_l0,1,baseline,7,7,7,b9766efac14f9587,results/optional/train/sarsa/seed1/q_table.txt,1,100,100,1.000000,7.000000,7.000000,0,1.000000,19,18,0.947368,0

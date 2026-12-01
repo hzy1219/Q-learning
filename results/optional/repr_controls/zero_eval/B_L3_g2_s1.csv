@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps,env,repr,table_states,alias_rate
+zeroB,zeroB_L3,1,g2,7,7,7,d0fc6202aef07b29,results/optional/repr_controls/tables/zero_relpat.txt,0,100,18,0.180000,24.444444,33.100000,82,3.492063,19,0,0.000000,-1,grid,relpat,86528,0.000000

@@ -1,0 +1,26 @@
+# P5 扩展实验运行记录
+时间        = 2026-12-01 10:56:06
+src_commit  = de52e3a10912ab38f577b9d9eff4e0bc7be00e10
+exe         = D:\Desktop\Q-learning\build\robot_ext.exe
+exe_sha256  = D7A75B71B3CE5DC1342CB8B6E40E494B94F56F98673C24A29CD8B78A182ECBDD
+seeds       = 1/2/3/4/5
+train_episodes = 2000
+eval_runs   = 100
+maps/level  = 20  (map_seed=1)
+g1_bases_7x7 = data/maps/baseline.txt / data/maps/dead_ends.txt / data/maps/open_field.txt
+g1_bases_15  = data/maps/ext/gen-p5base15/g7_rho0.20.txt / data/maps/ext/gen-p5base15b/g8_rho0.20.txt / data/maps/ext/gen-p5base15c/g10_rho0.20.txt
+quick       = False
+ps_version  = 7.7.0
+
+基准图 SHA-256 前 16 位（换一张图结果就不可比，源图是输入的一部分）：
+  7x7  data/maps/baseline.txt  3845FE8A5A2E84D3
+  7x7  data/maps/dead_ends.txt  22CB6D4A10BAC057
+  7x7  data/maps/open_field.txt  37E2DE2C8DC4ED6A
+  15x15 data/maps/ext/gen-p5base15/g7_rho0.20.txt  7DB5F4229C84AAAB
+  15x15 data/maps/ext/gen-p5base15b/g8_rho0.20.txt  CB2ABDC453E32332
+  15x15 data/maps/ext/gen-p5base15c/g10_rho0.20.txt  C63951E37476FCB4
+
+命令：
+  powershell -ExecutionPolicy Bypass -File scripts/ext_run.ps1 -OutDir <目录>
+  robot_ext.exe --task=train --map=<base> --seed=<s> --quiet --set train_episodes=2000 ...
+  robot_ext.exe --task=eval  --init-q=<q> [--allow-layout-mismatch] --map=<map> --seed=<s> --eval-runs=100 ...

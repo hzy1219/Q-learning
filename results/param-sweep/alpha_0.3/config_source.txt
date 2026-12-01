@@ -1,0 +1,16 @@
+# 扫描用例：只改 alpha（0.3），其余与 baseline.txt 完全一致
+# 预期：确定性环境下学得更快，但 Q 值波动更大（报告里对比"收敛所需回合"）。
+
+alpha = 0.3
+gamma = 0.9
+epsilon = 1.0
+epsilon_min = 0.05
+epsilon_decay = 0.995
+train_episodes = 2000
+max_steps = 200
+max_steps_multiplier = 5
+seed = 1
+
+step_reward = -1
+goal_reward = 0
+wall_reward = -1

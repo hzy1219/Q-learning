@@ -1,0 +1,2 @@
+group,level,seed,map_id,rows,cols,bfs_steps,map_hash,init_q,layout_match,eval_runs,successes,success_rate,avg_steps_on_success,avg_steps_all,truncated,step_ratio,q_reachable,q_covered,q_coverage,funnel_steps
+zeroA,zeroA_L3,5,g6,7,7,7,2387f2db13a2d841,results/optional/repr_controls/tables/zero_abs.txt,0,100,29,0.290000,21.689655,31.140000,71,3.098522,19,0,0.000000,-1

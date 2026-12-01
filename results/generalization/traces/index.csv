@@ -1,0 +1,8 @@
+"level","map_id","map_path","success_rate","trace"
+"l0","baseline","data/maps/baseline.txt","1.000000","results/generalization/traces/l0_baseline.csv"
+"g1a","g1a","data/maps/ext/g1/g1a/g1a.txt","1.000000","results/generalization/traces/g1a_g1a.csv"
+"g1b","g1b","data/maps/ext/g1/g1b/g1b.txt","1.000000","results/generalization/traces/g1b_g1b.csv"
+"g1c","g1c_dead_ends","data/maps/ext/g1-dead_ends/g1c/g1c_dead_ends.txt","0.000000","results/generalization/traces/g1c_g1c_dead_ends.csv"
+"g1c15","g1c","data/maps/ext/g1-15/g1c/g1c.txt","0.000000","results/generalization/traces/g1c15_g1c.csv"
+"l2","g11","data/maps/ext/g2/L2/g11.txt","0.000000","results/generalization/traces/l2_g11.csv"
+"l3","g12","data/maps/ext/g2/L3/g12.txt","0.000000","results/generalization/traces/l3_g12.csv"

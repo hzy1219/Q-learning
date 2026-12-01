@@ -1,0 +1,15 @@
+﻿# P5 扩展实验运行记录
+时间        = 2026-11-15 17:34:06
+exe         = D:\Desktop\cpp大作业\build\robot_ext.exe
+exe_sha256  = B2453196A98181A6CE3F168BB30EC9D532B70B6E829B12A0A8E24DA1B3A5FB11
+seeds       = 1/2/3/4/5
+train_episodes = 2000
+eval_runs   = 100
+maps/level  = 20  (map_seed=1)
+g1_base15   = data/maps/ext/gen-p5base15/g7_rho0.20.txt  (mapgen 产物；G1 三档在其上重做一遍)
+quick       = False
+ps_version  = 5.1.26100.9818
+
+命令：
+  robot_ext.exe --task=train --seed=<s> --quiet --set train_episodes=2000 --save-q=<out>/train/seed<s>/q_table.txt --qmap=... --episodes=... --csv=...
+  robot_ext.exe --task=eval  --init-q=<q> [--allow-layout-mismatch] --map=<map> --seed=<s> --eval-runs=100 --out=<raw csv>

@@ -1,0 +1,16 @@
+﻿# P5 扩展实验运行记录
+时间        = 2026-11-15 18:53:10
+exe         = D:\Desktop\cpp大作业\build\robot_ext.exe
+exe_sha256  = DC8294DE25615E5DB011C7EBDD8523C72654083DA8523AC466CB6C56050F64C0
+seeds       = 1/2/3/4/5
+train_episodes = 2000
+eval_runs   = 100
+maps/level  = 20  (map_seed=1)
+g1_bases_7x7 = data/maps/baseline.txt / data/maps/dead_ends.txt / data/maps/open_field.txt
+g1_bases_15  = data/maps/ext/gen-p5base15/g7_rho0.20.txt / data/maps/ext/gen-p5base15b/g8_rho0.20.txt / data/maps/ext/gen-p5base15c/g10_rho0.20.txt
+quick       = False
+ps_version  = 5.1.26100.9818
+
+命令：
+  robot_ext.exe --task=train --map=<base> --seed=<s> --quiet --set train_episodes=2000 ...
+  robot_ext.exe --task=eval  --init-q=<q> [--allow-layout-mismatch] --map=<map> --seed=<s> --eval-runs=100 ...

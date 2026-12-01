@@ -1,0 +1,2 @@
+seed,map_id,episodes,alpha,gamma,epsilon,epsilon_min,epsilon_decay,max_steps,max_steps_multiplier,step_reward,goal_reward,wall_reward,train_success_rate,eval_success_rate,avg_steps_on_success,avg_steps_all,truncated_count,bfs_steps,path
+1,dead_ends,2000,0.1,0.9,0.5,0.05,0.995,200,5,-1,0,-1,0.997,1,13,13,0,13,R;R;D;D;L;L;D;D;R;R;R;R;R

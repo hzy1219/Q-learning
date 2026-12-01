@@ -1,0 +1,5 @@
+case,map_id,seeds,n_seeds,bfs_steps,eval_success_mean,eval_success_min,eval_success_max,step_ratio_mean,avg_steps_on_success_mean,avg_steps_all_mean,train_success_mean,truncated_sum,in_main_mean,note
+"baseline","baseline","1/2/3/4/5",5,7,1.0000,1.0000,1.0000,1.0000,7.0000,7.0000,0.9776,0,1,""
+"baseline","corridor","1/2/3/4/5",5,8,1.0000,1.0000,1.0000,1.0000,8.0000,8.0000,0.9839,0,1,""
+"baseline","dead_ends","1/2/3/4/5",5,13,1.0000,1.0000,1.0000,1.0000,13.0000,13.0000,0.9795,0,1,""
+"baseline","open_field","1/2/3/4/5",5,4,1.0000,1.0000,1.0000,1.0000,4.0000,4.0000,0.9911,0,1,""
